@@ -1,0 +1,6 @@
+out/
+out2/
+node_modules/
+shots.cjs
+model_harness.py
+model_fit.json
